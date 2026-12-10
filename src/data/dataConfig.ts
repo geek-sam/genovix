@@ -140,11 +140,11 @@ export interface TeamMember {
 export const teamMembers: TeamMember[] = [
   {
     id: 1,
-    name: "Koraline Spencer",
+    name: "Genovixline Spencer",
     role: "Founder & CEO",
     image: "/team/koraline.png",
-    bio: "Koraline built Kora after a decade leading growth at two venture-backed startups, where she took both from Series A through acquisition. She founded Kora to give mid-market companies access to the same caliber of growth strategy that used to be reserved for companies with eight-figure budgets. She specializes in go-to-market architecture and has personally led engagements that have generated over ₹200M in client revenue.",
-    email: "koraline@kora.com",
+    bio: "Genovixline built Genovix after a decade leading growth at two venture-backed startups, where she took both from Series A through acquisition. She founded Genovix to give mid-market companies access to the same caliber of growth strategy that used to be reserved for companies with eight-figure budgets. She specializes in go-to-market architecture and has personally led engagements that have generated over ₹200M in client revenue.",
+    email: "koraline@genovix.com",
     socials: {
       x: "https://x.com/",
       linkedin: "https://linkedin.com/",
@@ -157,8 +157,8 @@ export const teamMembers: TeamMember[] = [
     name: "Priya Sharma",
     role: "Head of Growth Strategy",
     image: "/team/priya.png",
-    bio: "Priya leads growth strategy at Kora, helping businesses identify new opportunities, sharpen their positioning and develop strategies that create measurable commercial impact.",
-    email: "priya@kora.com",
+    bio: "Priya leads growth strategy at Genovix, helping businesses identify new opportunities, sharpen their positioning and develop strategies that create measurable commercial impact.",
+    email: "priya@genovix.com",
     socials: {
       x: "https://x.com/",
       linkedin: "https://linkedin.com/",
@@ -171,7 +171,7 @@ export const teamMembers: TeamMember[] = [
     role: "Senior Growth Consultant",
     image: "/team/james.png",
     bio: "James works closely with leadership teams to uncover growth opportunities, improve commercial performance and turn strategic priorities into practical execution plans.",
-    email: "james@kora.com",
+    email: "james@genovix.com",
     socials: {
       linkedin: "https://linkedin.com/",
       instagram: "https://instagram.com/",
@@ -183,7 +183,7 @@ export const teamMembers: TeamMember[] = [
     role: "Growth Operations Lead",
     image: "/team/alex.png",
     bio: "Alex builds the systems and operational processes that help teams work more efficiently, improve visibility and create repeatable revenue operations.",
-    email: "alex@kora.com",
+    email: "alex@genovix.com",
     socials: {
       x: "https://x.com/",
       linkedin: "https://linkedin.com/",
@@ -194,8 +194,8 @@ export const teamMembers: TeamMember[] = [
     name: "David Wilson",
     role: "Head of Client Solutions",
     image: "/team/david.png",
-    bio: "David leads client solutions, ensuring every engagement is aligned with business objectives and delivers meaningful outcomes for Kora's clients.",
-    email: "david@kora.com",
+    bio: "David leads client solutions, ensuring every engagement is aligned with business objectives and delivers meaningful outcomes for Genovix's clients.",
+    email: "david@genovix.com",
     socials: {
       linkedin: "https://linkedin.com/",
       facebook: "https://facebook.com/",
@@ -207,7 +207,7 @@ export const teamMembers: TeamMember[] = [
     role: "Revenue Strategist",
     image: "/team/rachel.png",
     bio: "Rachel specializes in revenue strategy, helping businesses optimize their customer journeys, strengthen commercial models and build sustainable growth.",
-    email: "rachel@kora.com",
+    email: "rachel@genovix.com",
     socials: {
       linkedin: "https://linkedin.com/",
       instagram: "https://instagram.com/",
@@ -343,24 +343,24 @@ export const faqCategories: FAQCategory[] = [
     label: "General",
     questions: [
       {
-        question: "What exactly does Kora do?",
+        question: "What exactly does Genovix do?",
         answer:
-          "We help B2B companies between ₹2M and ₹50M in revenue grow faster and more predictably. That means diagnosing what is stalling your growth, building the strategy to fix it, and working alongside your team to execute. We are not an agency that runs campaigns. We are a growth partner that works on the systems, processes, and positioning that drive sustainable revenue.",
+          "Genovix supports clinical research and medical innovation through research and development, clinical trial management, clinical data management, regulatory support, and site collaboration. We work alongside research teams and healthcare organizations to streamline clinical development and help turn scientific discoveries into meaningful healthcare solutions.",
       },
       {
         question: "What industries do you work with?",
         answer:
-          "We work primarily with B2B companies across technology, SaaS, professional services, and other growth-oriented industries. Our approach is tailored to each company's business model, market, and growth objectives.",
+          "We work with organizations across the healthcare, pharmaceutical, biotechnology, medical technology, and clinical research sectors. Our solutions are designed to support organizations involved in medical research, therapeutic development, and clinical trials.",
       },
       {
-        question: "How is Kora different from a marketing agency?",
+        question: "How is Genovix different from other research organizations?",
         answer:
-          "We focus on the entire growth system, not just marketing campaigns. We work on positioning, revenue operations, customer acquisition, conversion, and execution alongside your internal team.",
+          "We bring together scientific expertise, operational excellence, and a collaborative approach to clinical research. Rather than focusing on isolated activities, we emphasize the complete research journey, helping teams navigate complex processes while maintaining quality, efficiency, and regulatory alignment.",
       },
       {
-        question: "Who on our team would work with Kora?",
+        question: "Who will we work with at Genovix?",
         answer:
-          "You work directly with experienced growth strategists and operators. Our team collaborates with your leadership, marketing, sales, and operations teams to make sure strategies translate into measurable business outcomes.",
+          "You collaborate with research professionals and specialists who understand the clinical development landscape. Our team works alongside your leadership, clinical operations, research, and regulatory teams to align expertise with your study requirements and objectives.",
       },
     ],
   },
@@ -369,24 +369,24 @@ export const faqCategories: FAQCategory[] = [
     label: "Pricing",
     questions: [
       {
-        question: "How much does working with Kora cost?",
+        question: "How much do Genovix services cost?",
         answer:
-          "Our Growth Sprint starts at ₹2,500 per month, while Growth Partnership starts at ₹8,500 per month. Custom engagements are scoped according to your business needs and objectives.",
+          "The cost depends on the nature, complexity, and scope of your research requirements. Factors such as study design, trial duration, operational needs, and level of support influence the overall engagement. Contact our team to discuss your requirements and receive a tailored proposal.",
       },
       {
-        question: "Do you offer fixed-price engagements?",
+        question: "Do you offer customized research solutions?",
         answer:
-          "Yes. Our Growth Sprint follows a defined engagement structure. Ongoing Growth Partnerships and custom engagements are scoped based on the level of support and execution required.",
+          "Yes. We understand that every clinical research project has unique requirements. We develop tailored solutions based on your research objectives, therapeutic focus, operational needs, and development priorities.",
       },
       {
-        question: "Is there a minimum commitment?",
+        question: "Is there a minimum engagement period?",
         answer:
-          "Our Growth Sprint is an 8-week engagement. Ongoing partnerships are structured around your growth priorities and agreed engagement terms.",
+          "Engagement timelines vary depending on the scope and complexity of the project. We work with you to define realistic milestones, deliverables, and timelines that align with your clinical development objectives.",
       },
       {
-        question: "Is the discovery call free?",
+        question: "Can we schedule an initial consultation?",
         answer:
-          "Yes. Every engagement starts with a free 30-minute discovery call. We use it to understand your challenges, discuss your goals, and determine whether Kora is the right fit.",
+          "Absolutely. We offer an initial consultation to understand your research goals, discuss your challenges, and explore how Genovix can support your clinical development journey. Get in touch with our team to schedule a conversation.",
       },
     ],
   },
@@ -397,22 +397,22 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "How does the engagement process work?",
         answer:
-          "We start by understanding your business and diagnosing the biggest barriers to growth. We then develop a focused roadmap and work alongside your team to execute, measure, and continuously improve.",
+          "Our approach follows four key phases: Discover, Design, Execute, and Advance. We begin by understanding your research objectives and assessing requirements. Next, we develop a tailored strategy, coordinate execution, and continuously evaluate progress to support meaningful research outcomes.",
       },
       {
         question: "How quickly can we get started?",
         answer:
-          "After an initial discovery call and alignment on scope, we establish the engagement plan, identify priorities, and begin onboarding.",
+          "Getting started begins with an initial consultation to understand your research requirements. Once the scope, objectives, and expectations are aligned, we establish the engagement plan, define key milestones, and initiate the onboarding process.",
       },
       {
-        question: "Will our internal team be involved?",
+        question: "Will our internal research team be involved?",
         answer:
-          "Yes. We work collaboratively with your existing team. Our goal is to strengthen your internal capabilities while delivering measurable improvements.",
+          "Yes. Collaboration is central to our approach. We work closely with your existing researchers, clinical operations teams, investigators, and other relevant stakeholders to ensure alignment throughout the research process.",
       },
       {
-        question: "How do you measure success?",
+        question: "How do you ensure quality throughout clinical research?",
         answer:
-          "We align on measurable business outcomes such as revenue growth, customer acquisition costs, conversion rates, retention, and revenue efficiency.",
+          "We emphasize structured processes, quality-focused execution, appropriate documentation, and regulatory alignment. Our approach incorporates ongoing oversight and performance monitoring to help maintain consistency and accountability throughout the research journey.",
       },
     ],
   },
@@ -423,22 +423,22 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "How soon can we expect to see results?",
         answer:
-          "The timeline depends on your starting point, growth constraints, and engagement scope. We prioritize meaningful improvements and focus on creating measurable impact as early as possible.",
+          "Timelines depend on the research objectives, study design, therapeutic area, and complexity of the project. We establish clear milestones and focus on maintaining progress throughout each phase of clinical development.",
       },
       {
-        question: "What results have your clients achieved?",
+        question: "What outcomes can we expect from working with Genovix?",
         answer:
-          "Across the client results presented by Kora, companies have experienced improvements in revenue growth, customer acquisition efficiency, and retention.",
+          "Our goal is to support more structured clinical research, efficient trial operations, stronger collaboration, and reliable research processes. Specific outcomes depend on your project scope, requirements, and development objectives.",
       },
       {
-        question: "Do you provide performance reports?",
+        question: "Do you provide research progress reports?",
         answer:
-          "Yes. We use performance tracking and regular reviews to monitor progress, identify opportunities, and adjust the growth strategy.",
+          "Yes. Reporting and performance reviews can be structured around your project requirements. These may include study progress, operational milestones, data quality indicators, and relevant performance insights to help stakeholders stay informed.",
       },
       {
-        question: "What happens after the engagement ends?",
+        question: "What happens after a research engagement ends?",
         answer:
-          "We help ensure your team has the systems, frameworks, and knowledge to continue executing. Selected engagements also include a post-engagement check-in.",
+          "We aim to support a smooth transition by documenting relevant processes, sharing project insights, and aligning on next steps. Depending on the engagement, continued support may also be discussed to address evolving research needs and future development priorities.",
       },
     ],
   },

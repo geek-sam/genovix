@@ -285,7 +285,7 @@ const Footer = () => {
               <div className="mt-5 flex items-center gap-2.5">
                 <div className="relative h-10 w-10 overflow-hidden rounded-full border border-[#ac7fb9]">
                   <img
-                    src="/team/Koraline.png"
+                    src="/team/koraline.png"
                     alt="Koraline Spencer"
                     className="h-full w-full object-cover"
                   />
@@ -320,7 +320,7 @@ const Footer = () => {
                       <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
                     </svg>
                   </span>
-                  hello@Genovix.com
+                  hello@genovix.com
                 </button>
               </div>
 
@@ -349,7 +349,7 @@ const Footer = () => {
             ref={wordmarkRef}
             className="pointer-events-none absolute bottom-[-0.10em] left-[12%] -z-10 select-none opacity-0"
           >
-            <span className="block text-[clamp(150px,25vw,320px)] font-semibold leading-[0.76] tracking-[.005em] text-[#ac7fb9]">
+            <span className="block text-[clamp(120px,25vw,180px)] font-semibold leading-[0.76] tracking-[.005em] text-[#ac7fb9]">
               Genovix
             </span>
           </div>

@@ -17,7 +17,7 @@ const services = [
   "Pricing & Packaging",
 ];
 
-const revenues = ["Under $1M", "$1M - $5M", "$5M - $20M", "$20M+"];
+const revenues = ["Under ₹1M", "₹1M - ₹5M", "₹5M - ₹20M", "₹20M+"];
 
 const features = [
   {
@@ -371,7 +371,7 @@ const ContactSection: React.FC = () => {
                     rows={4}
                     value={formData.challenge}
                     onChange={handleChange}
-                    placeholder="We've plateaued at $8M ARR..."
+                    placeholder="We've plateaued at ₹8M ARR..."
                     className="w-full resize-y rounded-2xl border border-white/40 bg-white/95 px-4 py-3 text-xs outline-none transition placeholder:text-[#73787B] focus:border-white"
                   />
                 </div>
