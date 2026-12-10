@@ -27,7 +27,7 @@ export const services: Service[] = [
       "Clinical Site Management",
       "Study Performance Oversight",
     ],
-    image: "/services/clinical-operations.png",
+    image: "/services/service-01.webp",
     testimonial:
       "Genovix brought clarity, structure, and expertise to every stage of our clinical research journey.",
     author: "James Martin",
@@ -48,7 +48,7 @@ export const services: Service[] = [
       "Scientific Consultation",
       "Development Planning",
     ],
-    image: "/services/research-development.png",
+    image: "/services/service-02.jpg",
     testimonial:
       "Their scientific expertise and collaborative approach helped us move our research forward with greater confidence.",
     author: "Alex Morgan",
@@ -69,7 +69,7 @@ export const services: Service[] = [
       "Data Quality Management",
       "Clinical Research Reporting",
     ],
-    image: "/services/clinical-data.png",
+    image: "/services/service-03.avif",
     testimonial:
       "Genovix helped us bring greater consistency and confidence to our clinical data processes.",
     author: "Daniel Carter",
@@ -90,7 +90,7 @@ export const services: Service[] = [
       "Clinical Trial Compliance",
       "Audit & Inspection Readiness",
     ],
-    image: "/services/regulatory-compliance.png",
+    image: "/services/service-04.jpg",
     testimonial:
       "Their attention to quality and regulatory requirements made our research processes more structured and dependable.",
     author: "Sarah Williams",
@@ -111,7 +111,7 @@ export const services: Service[] = [
       "Patient Retention Strategies",
       "Site Performance Coordination",
     ],
-    image: "/services/site-patient-engagement.png",
+    image: "/services/service-05.jpg",
     testimonial:
       "Genovix understands that successful clinical research begins with strong relationships and meaningful collaboration.",
     author: "Michael Reed",
@@ -231,26 +231,26 @@ export const testimonials: Testimonial[] = [
   {
     id: 1,
     quote:
-      "I was skeptical of consultants—we'd been burned before by firms that delivered pretty slides and then disappeared. Kora was different. They rolled up their sleeves, challenged our assumptions, and stayed until the changes actually stuck.",
+      "Working with Genovix transformed how we approach clinical research. Their attention to detail and commitment to quality made a meaningful difference.",
     name: "Marcus Thompson",
-    role: "President, Theo",
+    role: "Clinical Operations Director",
     avatar: "/testimonials/marcus.png",
     logo: "/images/testimonials/theo-signature.svg",
   },
   {
     id: 2,
     quote:
-      "Kora helped us see around corners. When everyone else was telling us to grow headcount, they helped us realize we had a conversion problem, not a capacity problem. That insight alone saved us from making a costly mistake.",
+      "Genovix understood our research objectives from the beginning. Their expertise and collaborative mindset helped us navigate complex clinical development challenges.",
     name: "David Kim",
-    role: "VP Strategy, Sitemark",
+    role: "Head of Research & Development",
     avatar: "/testimonials/david.png",
   },
   {
     id: 3,
     quote:
-      "What sets Kora apart is their commitment to building our capabilities, not creating dependency. A year after our engagement ended, we're still using the frameworks they taught us. That's the mark of a true partner.",
+      "What sets Genovix apart is their commitment to building lasting partnerships. Their team brings together scientific knowledge, reliability, and a genuine focus on progress.",
     name: "Jennifer Holland",
-    role: "CFO, Elevance",
+    role: "Clinical Research Partner",
     avatar: "/testimonials/jennifer.png",
   },
 ];

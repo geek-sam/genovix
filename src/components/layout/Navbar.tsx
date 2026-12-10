@@ -55,7 +55,7 @@ const Navbar: React.FC = () => {
         >
           Book a call
           <img
-            src="/team/Koraline.png"
+            src="/team/koraline.png"
             alt="Book a call"
             className="h-12 w-12 rounded-full border-2 border-white object-cover"
           />

@@ -1,7 +1,7 @@
 import ContactSection from "../components/sections/CaseStudy/ContactSection";
 import FAQSection from "../components/sections/Home/FAQSection";
 import HomeExperience from "../components/sections/Home/HomeExperience";
-import InsightsSection from "../components/sections/Home/InsightsSection";
+// import InsightsSection from "../components/sections/Home/InsightsSection";
 import PricingSection from "../components/sections/Home/PricingSection";
 import ProcessSection from "../components/sections/Home/ProcessSection";
 import ResultsSection from "../components/sections/Home/ResultsSection";
@@ -20,7 +20,7 @@ const HomePage: React.FC = () => {
       <ResultsSection />
       <PricingSection />
       <FAQSection />
-      <InsightsSection />
+      {/* <InsightsSection /> */}
       <ContactSection />
     </main>
   );

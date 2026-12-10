@@ -58,7 +58,7 @@ const ComparisonSection: React.FC = () => {
             {/* Genovix Logo */}
             <div className="mt-2 flex items-center gap-2">
               <div className="w-9 h-9 rounded-full bg-[#ac7fb9] flex items-center justify-center">
-                <svg
+                {/* <svg
                   width="25"
                   height="25"
                   viewBox="0 0 25 25"
@@ -76,7 +76,8 @@ const ComparisonSection: React.FC = () => {
                     <path d="M12.5 12.5L8 17L3.5 12.5L8 8" />
                     <path d="M8 17L12.5 21.5L17 17" />
                   </g>
-                </svg>
+                </svg> */}
+                <p className="text-[20px] text-white">✿</p>
               </div>
 
               <span className="text-[28px] leading-none font-semibold tracking-[-1.8px] text-[#242424]">
@@ -124,7 +125,7 @@ const ComparisonSection: React.FC = () => {
         {/* AFTER CARD */}
         <article
           data-after-card
-          className="absolute z-[1] w-[min(450px,44vw)] h-[600px] flex flex-col justify-between overflow-hidden rounded-[20px] bg-[#8dc3e6] p-6 text-[#ffffff] shadow-[0_20px_80px_rgba(0,0,0,0.12)] md:rounded-[32px] md:p-10"
+          className="absolute z-[1] w-[min(450px,44vw)] h-[600px] flex flex-col justify-between overflow-hidden rounded-[20px] bg-[#ac7fb9] p-6 text-[#ffffff] shadow-[0_20px_80px_rgba(0,0,0,0.12)] md:rounded-[32px] md:p-10"
         >
           {/* Header */}
           <div>
@@ -133,7 +134,7 @@ const ComparisonSection: React.FC = () => {
             {/* Genovix Logo */}
             <div className="mt-2 flex items-center gap-2">
               <div className="w-9 h-9 rounded-full bg-[#FBFBF8] flex items-center justify-center">
-                <svg
+                {/* <svg
                   width="25"
                   height="25"
                   viewBox="0 0 25 25"
@@ -151,7 +152,8 @@ const ComparisonSection: React.FC = () => {
                     <path d="M12.5 12.5L8 17L3.5 12.5L8 8" />
                     <path d="M8 17L12.5 21.5L17 17" />
                   </g>
-                </svg>
+                </svg> */}
+                <p className="text-[20px] text-[#ac7fb9]">✿</p>
               </div>
 
               <span className="text-[28px] leading-none font-semibold tracking-[-1.8px] text-white">

@@ -134,10 +134,10 @@ const ServicesSection = () => {
               to help advance medical innovation.
             </p>
 
-            <p className="mt-5 text-[11px] font-medium leading-relaxed text-[#777777] md:text-[13px]">
+            {/* <p className="mt-5 text-[11px] font-medium leading-relaxed text-[#777777] md:text-[13px]">
               *Across B2B clients with $5M to $50M in annual revenue over a
               standard 6-month engagement.
-            </p>
+            </p> */}
           </div>
           {/* REVENUE COMPARISON CHART */}
           <div className="mt-14 md:mt-[52px]">
@@ -157,8 +157,8 @@ const ServicesSection = () => {
               </div>
 
               {/* Revenue Bars */}
-              <div className="relative flex flex-col gap-[10px] py-10">
-                {/* WITH Genovix */}
+              {/* <div className="relative flex flex-col gap-[10px] py-10">
+
                 <div
                   ref={GenovixBarRef}
                   className="relative flex h-[50px] w-0 items-center overflow-hidden rounded-[16px] bg-[#8dc3e6] md:h-[51px]"
@@ -172,7 +172,7 @@ const ServicesSection = () => {
                   </div>
                 </div>
 
-                {/* WITHOUT Genovix */}
+
                 <div
                   ref={withoutBarRef}
                   className="relative flex h-[50px] w-0 items-center overflow-hidden rounded-[16px] bg-[#e5e5e5] md:h-[51px]"
@@ -185,10 +185,10 @@ const ServicesSection = () => {
                     <span>$9.6M avg ARR</span>
                   </div>
                 </div>
-              </div>
+              </div> */}
 
               {/* Horizontal Axis */}
-              <div
+              {/* <div
                 ref={axisRef}
                 className="relative border-t border-dashed border-[#dededb] opacity-0"
               >
@@ -208,13 +208,13 @@ const ServicesSection = () => {
                     </div>
                   ))}
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Axis Description */}
-            <p className="mt-8 text-center text-[12px] font-medium text-[#777777] md:mt-9 md:text-[13px]">
+            {/* <p className="mt-8 text-center text-[12px] font-medium text-[#777777] md:mt-9 md:text-[13px]">
               Annual Recurring Revenue ($M)
-            </p>
+            </p> */}
           </div>
         </div>
       </div>

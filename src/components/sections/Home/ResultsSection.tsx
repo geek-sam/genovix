@@ -20,9 +20,7 @@ const metrics = [
     decimals: 1,
     description: (
       <>
-        Revenue increase
-        <br />
-        achieved within 18 months.
+        Clinical research <br /> projects supported.
       </>
     ),
     icon: "revenue",
@@ -34,9 +32,8 @@ const metrics = [
     decimals: 0,
     description: (
       <>
-        Average reduction in
-        <br />
-        customer acquisition costs.
+        Research professionals <br />
+        and clinical experts.
       </>
     ),
     icon: "customer",
@@ -46,7 +43,11 @@ const metrics = [
     value: 90,
     suffix: "%",
     decimals: 0,
-    description: "Client retention rate.",
+    description: (
+      <>
+        Commitment to quality and <br /> regulatory compliance.
+      </>
+    ),
     icon: "retention",
   },
   {
@@ -56,9 +57,7 @@ const metrics = [
     decimals: 0,
     description: (
       <>
-        Portfolio companies that have
-        <br />
-        raised Series B or beyond.
+        Clinical research sites and <br /> institutional partnerships.
       </>
     ),
     icon: "growth",
@@ -198,17 +197,19 @@ const ResultsSection = () => {
           </a>
 
           <p className="mt-5 max-w-[230px] text-[12px] leading-[1.6] text-[#666]">
-            We're in the business of making things actually happen for our
-            clients.
+            We're committed to advancing medical research through scientific
+            expertise, meaningful collaboration, and innovative clinical
+            solutions.
           </p>
         </div>
 
         {/* Founder Message */}
         <div>
           <h2 className="text-[clamp(23px,2.4vw,32px)] font-normal leading-[1.2] tracking-[-0.055em] text-[#686868]">
-            I've personally led 40+ growth engagements.
-            <span className="block font-medium text-[#252525]">
-              Let me show you what's possible for yours.
+            We believe better research leads to better possibilities.{" "}
+            <span className="font-medium text-[#252525]">
+              Let's explore what's possible for your next clinical research
+              journey.
             </span>
           </h2>
 
@@ -216,7 +217,7 @@ const ResultsSection = () => {
           <div className="mt-7 flex items-center gap-3">
             <div className="relative h-12 w-12 overflow-hidden rounded-full border border-[#ac7fb9]">
               <img
-                src="/team/Koraline.png"
+                src="/team/koraline.png"
                 alt="Koraline Spencer"
                 className="h-full w-full object-cover"
               />
@@ -254,8 +255,8 @@ const ResultsSection = () => {
                 </span>
 
                 <h3 className="mt-4 max-w-[570px] text-[23px] leading-[1.35] tracking-[-0.055em] font-medium text-[#252525] sm:text-[25px]">
-                  How Sitemark broke through an $18M plateau and grew 47% in six
-                  months.
+                  How Genovix streamlined clinical research and strengthened
+                  trial operations.
                 </h3>
               </div>
 
@@ -269,7 +270,7 @@ const ResultsSection = () => {
                     </span>
                   </div>
                   <span className="text-[11px] text-[#656565]">
-                    Enterprise Software
+                    Biotechnology & Healthcare
                   </span>
                 </div>
 
@@ -317,8 +318,8 @@ const ResultsSection = () => {
                     </span>
                   </div>
 
-                  <p className="mt-9 text-[11px] tracking-tight text-[#656565]">
-                    Revenue growth in 6 months
+                  <p className="mt-9 text-sm tracking-tight text-[#656565]">
+                    Improvement in operational efficiency
                   </p>
                 </div>
               </div>
@@ -341,8 +342,8 @@ const ResultsSection = () => {
                     </span>
                   </div>
 
-                  <p className="mt-9 text-[11px] tracking-tight text-[#656565]">
-                    Pipeline velocity increase
+                  <p className="mt-9 text-sm tracking-tight text-[#656565]">
+                    Reduction in study coordination time
                   </p>
                 </div>
               </div>
@@ -391,8 +392,10 @@ const ResultsSection = () => {
                 </div>
 
                 <p className="text-[10px] leading-[1.5] text-[#555] sm:text-[11px]">
-                  "Genovix helped us realize we had a conversion problem, not a
-                  capacity problem."
+                  "Genovix brought a more structured approach to our clinical
+                  research. Their collaborative mindset and attention to detail
+                  helped us navigate complex research operations with
+                  confidence."
                 </p>
 
                 <div className="mt-3 flex items-center gap-2">

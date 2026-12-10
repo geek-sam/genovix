@@ -2,9 +2,9 @@ import React from "react";
 
 const benefits = [
   {
-    title: "Performance Tracking.",
+    title: "Research Performance Tracking",
     description:
-      "Real-time dashboards on every metric that matters. Monthly reports on pipeline health, revenue velocity, and ROI.",
+      "Monitor clinical research progress through structured reporting, data insights, and performance assessments. Stay informed about study milestones, operational efficiency, and research outcomes.",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -22,9 +22,9 @@ const benefits = [
     ),
   },
   {
-    title: "Ongoing Optimization.",
+    title: "Continuous Improvement",
     description:
-      "Quarterly reviews to refine what's working and cut what isn't. Adjust positioning, retune pricing, scale the wins.",
+      "We regularly evaluate research processes, identify opportunities for improvement, and refine strategies to strengthen efficiency, quality, and clinical development outcomes.",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -41,9 +41,9 @@ const benefits = [
     ),
   },
   {
-    title: "Support & Training.",
+    title: "Expert Support & Guidance",
     description:
-      "Train new hires on the playbooks, update processes, get answers when you need them.",
+      "Access ongoing guidance from experienced research professionals. We support your teams with knowledge sharing, process guidance, and assistance throughout the research journey.",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -69,9 +69,11 @@ const OperatingBenefits: React.FC = () => {
       <div className="mx-auto max-w-[1500px]">
         {/* SECTION HEADING */}
         <h2 className="max-w-[750px] text-[clamp(29px,2.7vw,42px)] font-medium leading-[1.12] tracking-[-0.055em] text-[#252525]">
-          We operate at the pace of your
-          <br className="hidden sm:block" />
-          pipeline, <span className="text-[#777777]">not a project plan.</span>
+          We support your research journey,
+          <br className="hidden sm:block" />{" "}
+          <span className="text-[#777777]">
+            from planning to meaningful progress.
+          </span>
         </h2>
 
         {/* BENEFITS PANEL */}

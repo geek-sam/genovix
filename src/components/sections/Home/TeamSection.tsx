@@ -19,8 +19,8 @@ const TeamSection = () => {
           <div className="mx-auto max-w-[1500px]">
             {/* Logo */}
             <div className="mb-5 flex items-center gap-2">
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-black text-[#8dc3e6]">
-                <span className="text-sm font-bold">✿</span>
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#ac7fb9]">
+                <span className="text-md font-bold text-white">✿</span>
               </span>
 
               <span className="text-lg font-semibold tracking-tight text-black">

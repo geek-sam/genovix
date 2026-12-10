@@ -23,16 +23,16 @@ const TestimonialsSection = () => {
           {/* Testimonial Glass Card */}
           <div className="absolute left-6 top-1/2 w-[calc(100%-48px)] max-w-[302px] -translate-y-1/2 rounded-[24px] border border-white/40 bg-white/30 p-5 text-white shadow-xl backdrop-blur-xl md:left-[2.5%] md:top-[27%] md:w-[302px] md:translate-y-0 md:p-6">
             <h3 className="text-[18px] font-semibold leading-[1.5] tracking-[-0.035em]">
-              "Genovix didn't just give us a strategy—they helped us become a
-              more strategic company."
+              "Genovix brought the expertise and clarity we needed to move our
+              clinical research forward with confidence."
             </h3>
 
             <div className="my-4 h-px bg-white/40" />
 
             <p className="text-[11px] font-medium leading-[1.6] text-white/85">
-              They identified three fundamental issues that we'd been blind to
-              for years. Two years later, we're at $52M and just closed our
-              Series B.
+              Their collaborative approach helped us streamline research
+              processes, strengthen coordination, and focus on what truly
+              matters—advancing medical innovation.
             </p>
 
             <div className="mt-5 flex items-center gap-3">
