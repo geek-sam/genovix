@@ -313,7 +313,7 @@ const ResultsSection = () => {
                     <span className="text-[48px] leading-none tracking-[-0.07em] font-medium text-[#262626] sm:text-[52px]">
                       47
                     </span>
-                    <span className="mt-0.5 text-2xl font-semibold text-[#58C49D]">
+                    <span className="mt-0.5 text-2xl font-semibold text-[#ac7fb9]">
                       %
                     </span>
                   </div>
@@ -337,7 +337,7 @@ const ResultsSection = () => {
                     <span className="text-[48px] leading-none tracking-[-0.07em] font-medium text-[#262626] sm:text-[52px]">
                       2.4
                     </span>
-                    <span className="mt-0.5 text-2xl font-semibold text-[#58C49D]">
+                    <span className="mt-0.5 text-2xl font-semibold text-[#ac7fb9]">
                       x
                     </span>
                   </div>
@@ -386,7 +386,8 @@ const ResultsSection = () => {
                   {[1, 2, 3, 4, 5].map((star) => (
                     <span
                       key={star}
-                      className="h-1.5 w-1.5 rounded-full bg-[#58C49D]"
+                      className="h-1.5 w-1.5 rounded-full bg-[#ac7fb9]"
+                      // 995eac
                     />
                   ))}
                 </div>
@@ -436,7 +437,7 @@ const ResultsSection = () => {
             {/* CTA */}
             <a
               href="/case-studies/sitemark"
-              className="flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#58C49D] px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#43B58D]"
+              className="flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#ac7fb9] px-6 py-3 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#995eac]"
             >
               View Case Study
               <ArrowUpRight
