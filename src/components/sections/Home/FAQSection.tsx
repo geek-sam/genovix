@@ -23,14 +23,14 @@ const FAQSection = () => {
 
   const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText("support@Genovix.com");
+      await navigator.clipboard.writeText("support@genovix.com");
       setCopied(true);
 
       window.setTimeout(() => {
         setCopied(false);
       }, 1800);
     } catch {
-      window.location.href = "mailto:support@Genovix.com";
+      window.location.href = "mailto:support@genovix.com";
     }
   };
 
@@ -171,7 +171,7 @@ const FAQSection = () => {
               type="button"
               onClick={handleCopyEmail}
               className="group flex items-center gap-2.5 text-[clamp(18px,3vw,25px)] font-medium tracking-[-0.055em] text-[#292929] transition-colors duration-300 hover:text-[#ac7fb9]"
-              aria-label="Copy support@Genovix.com"
+              aria-label="Copy support@genovix.com"
             >
               <span className="flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-full bg-[#ac7fb9] text-white transition-transform duration-300 group-hover:scale-110">
                 {copied ? (
@@ -199,7 +199,7 @@ const FAQSection = () => {
               </span>
 
               <span className="truncate">
-                {copied ? "Email copied!" : "support@Genovix.com"}
+                {copied ? "Email copied!" : "support@genovix.com"}
               </span>
             </button>
           </div>

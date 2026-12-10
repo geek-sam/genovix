@@ -21,18 +21,33 @@ const ServicesSection = () => {
 
   useLayoutEffect(() => {
     const ctx = gsap.context(() => {
-      // Initial animation states
-      gsap.set([GenovixBarRef.current, withoutBarRef.current], { width: 0 });
+      const barTargets = [
+        GenovixBarRef.current,
+        withoutBarRef.current,
+      ].filter((el): el is HTMLDivElement => el !== null);
 
-      gsap.set(
-        [
-          gridRef.current,
-          GenovixLabelRef.current,
-          withoutLabelRef.current,
-          axisRef.current,
-        ],
-        { opacity: 0 },
-      );
+      const fadeTargets = [
+        gridRef.current,
+        GenovixLabelRef.current,
+        withoutLabelRef.current,
+        axisRef.current,
+      ].filter((el): el is HTMLDivElement => el !== null);
+
+      // Initial animation states
+      if (barTargets.length > 0) {
+        gsap.set(barTargets, { width: 0 });
+      }
+
+      if (fadeTargets.length > 0) {
+        gsap.set(fadeTargets, { opacity: 0 });
+      }
+
+      if (
+        !sectionRef.current ||
+        (barTargets.length === 0 && fadeTargets.length === 0)
+      ) {
+        return;
+      }
 
       // Chart animation - plays only once
       const timeline = gsap.timeline({
@@ -43,68 +58,48 @@ const ServicesSection = () => {
         },
       });
 
-      // 01. Grid lines
-      timeline.to(
-        gridRef.current,
+      const animationSteps: Array<{
+        el: HTMLDivElement | null;
+        vars: gsap.TweenVars;
+        position: number;
+      }> = [
         {
-          opacity: 1,
-          duration: 0.7,
-          ease: "power2.out",
+          el: gridRef.current,
+          vars: { opacity: 1, duration: 0.7, ease: "power2.out" },
+          position: 0,
         },
-        0,
-      );
+        {
+          el: GenovixBarRef.current,
+          vars: { width: "100%", duration: 1.5, ease: "power3.out" },
+          position: 0.3,
+        },
+        {
+          el: GenovixLabelRef.current,
+          vars: { opacity: 1, duration: 0.5 },
+          position: 1,
+        },
+        {
+          el: withoutBarRef.current,
+          vars: { width: "67.6%", duration: 1.4, ease: "power3.out" },
+          position: 0.8,
+        },
+        {
+          el: withoutLabelRef.current,
+          vars: { opacity: 1, duration: 0.5 },
+          position: 1.5,
+        },
+        {
+          el: axisRef.current,
+          vars: { opacity: 1, duration: 0.6 },
+          position: 1.8,
+        },
+      ];
 
-      // 02. With Genovix bar
-      timeline.to(
-        GenovixBarRef.current,
-        {
-          width: "100%",
-          duration: 1.5,
-          ease: "power3.out",
-        },
-        0.3,
-      );
-
-      // 03. Genovix label
-      timeline.to(
-        GenovixLabelRef.current,
-        {
-          opacity: 1,
-          duration: 0.5,
-        },
-        1,
-      );
-
-      // 04. Without Genovix bar
-      timeline.to(
-        withoutBarRef.current,
-        {
-          width: "67.6%",
-          duration: 1.4,
-          ease: "power3.out",
-        },
-        0.8,
-      );
-
-      // 05. Without label
-      timeline.to(
-        withoutLabelRef.current,
-        {
-          opacity: 1,
-          duration: 0.5,
-        },
-        1.5,
-      );
-
-      // 06. Axis labels
-      timeline.to(
-        axisRef.current,
-        {
-          opacity: 1,
-          duration: 0.6,
-        },
-        1.8,
-      );
+      animationSteps.forEach(({ el, vars, position }) => {
+        if (el) {
+          timeline.to(el, vars, position);
+        }
+      });
     }, sectionRef);
 
     return () => ctx.revert();
