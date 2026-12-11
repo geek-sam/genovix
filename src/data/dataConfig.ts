@@ -27,7 +27,7 @@ export const services: Service[] = [
       "Clinical Site Management",
       "Study Performance Oversight",
     ],
-    image: "/services/service-01.webp",
+    image: "/services/service-01.avif",
     testimonial:
       "Genovix brought clarity, structure, and expertise to every stage of our clinical research journey.",
     author: "James Martin",

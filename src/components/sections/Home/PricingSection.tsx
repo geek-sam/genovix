@@ -80,7 +80,7 @@ const PricingSection = () => {
                 </div>
 
                 <p className="text-[11px] font-medium">
-                  Trusted by 50+ companies
+                  Trusted by 50+ research and healthcare partners
                 </p>
               </div>
             </div>

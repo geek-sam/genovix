@@ -415,7 +415,7 @@ const ResultsSection = () => {
             {/* Project Hero Image */}
             <div className="group relative h-[260px] overflow-hidden rounded-[25px] bg-[#101A1C] sm:h-[320px] lg:flex-1">
               <img
-                src="/csHero.png"
+                src="/images/csHero.avif"
                 alt="Sitemark campaign visual"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -426,9 +426,9 @@ const ResultsSection = () => {
               {/* Brand Logo */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="flex items-center gap-2 text-white">
-                  <span className="text-3xl font-bold">✳</span>
+                  <span className="text-3xl font-bold">✿</span>
                   <span className="text-xl font-semibold tracking-tight">
-                    Sitemark
+                    Genovix
                   </span>
                 </div>
               </div>

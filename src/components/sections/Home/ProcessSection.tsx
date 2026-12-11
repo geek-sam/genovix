@@ -298,8 +298,8 @@ const ProcessSection = () => {
         </div>
       </div>
       <HowWeWorkSection
-        videoSrc="/videos/how-we-work.mp4"
-        poster="/images/how-we-work-poster.jpg"
+        videoSrc="/how-we-work.mp4"
+        poster="/images/office-work-poster.png"
       />
 
       <OperatingBenefits />
