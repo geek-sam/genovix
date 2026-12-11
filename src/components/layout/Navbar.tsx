@@ -11,7 +11,7 @@ const Navbar: React.FC = () => {
   ];
 
   return (
-    <header className="mx-auto fixed inset-x-0 top-0 z-[100] flex w-full max-w-[1920px] items-start justify-between bg-transparent px-20 pt-6 md:pt-7 lg:px-4 pointer-events-none">
+    <header className="mx-auto fixed inset-x-0 top-0 z-[100] flex w-full max-w-[1920px] items-start justify-between bg-transparent px-6 pt-6 md:pt-7 lg:px-4 pointer-events-none">
       {/* Desktop Navigation */}
       <nav className="ml-3 hidden h-[61px] items-center gap-9 rounded-full bg-white px-5 text-[#171717] shadow-sm pointer-events-auto md:flex">
         {/* Logo */}
@@ -75,7 +75,7 @@ const Navbar: React.FC = () => {
 
       {/* Mobile Menu */}
       <div
-        className={`absolute left-3 right-3 top-[68px] rounded-[24px] bg-white p-5 text-black shadow-xl transition-all duration-300 md:hidden ${
+        className={`absolute left-4 right-4 top-[84px] rounded-[24px] bg-white p-5 text-black shadow-xl transition-all duration-300 md:hidden ${
           menuOpen
             ? "pointer-events-auto translate-y-0 opacity-100"
             : "pointer-events-none -translate-y-3 opacity-0"
