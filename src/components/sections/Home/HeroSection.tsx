@@ -32,7 +32,7 @@ const HeroSection: React.FC = () => {
         {/* Initial Hero Content */}
         <div
           data-hero-content
-          className="absolute inset-0 z-10 flex flex-col justify-between px-6 pb-8 pt-36 text-white md:px-[3.6%] md:pb-10 md:pt-[145px]"
+          className="absolute inset-0 z-10 flex flex-col justify-between px-6 pb-8 pt-24 text-white md:px-[3.6%] md:pb-10 md:pt-[145px]"
         >
           {/* Hero Heading */}
           <div className="max-w-[1100px]">

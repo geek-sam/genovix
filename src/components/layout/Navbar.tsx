@@ -48,7 +48,7 @@ const Navbar: React.FC = () => {
       </a>
 
       {/* Right Actions */}
-      <div className="pointer-events-auto flex items-center gap-2 mr-3">
+      <div className="pointer-events-auto flex items-center gap-2 mr-0 md:mr-3">
         <a
           href="/contact"
           className="hidden h-[61px] items-center gap-3 rounded-full bg-[#171717] py-2 pl-5 pr-2 text-[15px] text-white transition-transform hover:scale-105 sm:flex"
