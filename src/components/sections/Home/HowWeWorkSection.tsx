@@ -16,6 +16,8 @@ const HowWeWorkSection = ({
   const [posterLoaded, setPosterLoaded] = useState(true);
   const [videoError, setVideoError] = useState(false);
 
+  console.log("videoLoaded", "posterLoaded", videoLoaded, posterLoaded);
+
   const handlePlay = async () => {
     const video = videoRef.current;
     if (!video) return;
