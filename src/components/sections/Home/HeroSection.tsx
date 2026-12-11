@@ -128,7 +128,7 @@ const HeroSection: React.FC = () => {
             >
               <div className="h-[190px] w-[38%] shrink-0 overflow-hidden rounded-[20px] bg-black md:h-[200px]">
                 <img
-                  src="/csHero.avif"
+                  src="/images/csHero.avif"
                   alt="Sitemark case study"
                   className="h-full w-full object-cover"
                 />
