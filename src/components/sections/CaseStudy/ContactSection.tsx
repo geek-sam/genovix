@@ -3,7 +3,6 @@ import {
   TrendingUp,
   Users,
   ListChecks,
-  CircleCheck,
   Loader2,
   CheckCircle2,
   AlertCircle,
