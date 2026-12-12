@@ -205,7 +205,7 @@ const ContactSection: React.FC = () => {
                 {[1, 2, 3, 4, 5].map((dot) => (
                   <span
                     key={dot}
-                    className="h-2 w-2 rounded-full bg-[#58D2A6]"
+                    className="h-2 w-2 rounded-full bg-[#ac7fb9]"
                   />
                 ))}
               </div>
@@ -241,8 +241,8 @@ const ContactSection: React.FC = () => {
               <div className="p-6 sm:p-8">
                 {/* Logo */}
                 <div className="mb-5 flex items-center gap-2">
-                  <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#5BDBB0] text-white">
-                    <CircleCheck size={13} />
+                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-[#ac7fb9] text-white">
+                    ✿
                   </span>
 
                   <span className="text-base font-bold tracking-tight">
@@ -316,7 +316,7 @@ const ContactSection: React.FC = () => {
                         >
                           <span
                             className={`h-3 w-3 rounded-full ${
-                              active ? "bg-[#5BD9AD]" : "bg-white/80"
+                              active ? "bg-[#ac7fb9]" : "bg-white/80"
                             }`}
                           />
                           {service}
@@ -350,7 +350,7 @@ const ContactSection: React.FC = () => {
                         >
                           <span
                             className={`h-3 w-3 rounded-full ${
-                              active ? "bg-[#5BD9AD]" : "bg-white/80"
+                              active ? "bg-[#ac7fb9]" : "bg-white/80"
                             }`}
                           />
                           {revenue}
@@ -384,7 +384,7 @@ const ContactSection: React.FC = () => {
                     checked={formData.terms}
                     onChange={handleChange}
                     required
-                    className="h-3.5 w-3.5 accent-[#55CFA7]"
+                    className="h-3.5 w-3.5 accent-[#ac7fb9]"
                   />
                   By submitting, you agree to our terms of service.
                 </label>
