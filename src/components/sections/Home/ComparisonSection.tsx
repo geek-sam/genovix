@@ -14,6 +14,32 @@ const afterItems = [
   "Seamless coordination for more efficient clinical trials.",
 ];
 
+// Shared responsive classes, so both cards always stay the same size.
+const card =
+  "absolute flex h-[min(600px,calc(100svh-32px))] w-[min(450px,calc(100vw-32px))] flex-col justify-between overflow-hidden rounded-[20px] p-5 md:w-[min(450px,44vw)] md:rounded-[32px] md:p-6 lg:p-10 [@media(max-height:500px)]:p-4";
+
+const logoRow = "mt-2 flex items-center gap-2 [@media(max-height:500px)]:mt-1";
+
+const logoMark =
+  "flex h-8 w-8 items-center justify-center rounded-full md:h-9 md:w-9";
+
+const wordmark =
+  "text-[24px] font-semibold leading-none tracking-[-1.5px] md:text-[28px] md:tracking-[-1.8px]";
+
+const headline =
+  "mt-6 text-[clamp(24px,7.4vw,32px)] font-medium leading-[1.1] tracking-[-0.06em] md:mt-8 md:text-[clamp(26px,3.2vw,40px)] lg:mt-10 [@media(max-height:500px)]:mt-3 [@media(max-height:500px)]:text-[22px]";
+
+const list =
+  "flex flex-col gap-4 pt-4 lg:gap-5 lg:pt-6 [@media(max-height:700px)]:pt-4 [@media(max-height:700px)]:gap-3 [@media(max-height:500px)]:gap-2 [@media(max-height:500px)]:pt-2";
+
+const bullet =
+  "flex h-6 w-6 shrink-0 items-center justify-center rounded-full lg:h-[31px] lg:w-[31px] [@media(max-height:500px)]:h-5 [@media(max-height:500px)]:w-5";
+
+const icon = "h-4 w-4 lg:h-5 lg:w-5";
+
+const itemText =
+  "text-[14px] font-medium leading-[1.35] tracking-[-0.3px] md:text-[15px] lg:text-[18px] lg:leading-[1.4] lg:tracking-[-0.65px] [@media(max-height:700px)]:text-[14px] [@media(max-height:500px)]:text-[13px]";
+
 const ComparisonSection: React.FC = () => {
   return (
     <section
@@ -25,7 +51,7 @@ const ComparisonSection: React.FC = () => {
         data-comparison-heading
         className="absolute inset-0 z-10 flex flex-col items-center justify-center px-4 text-center"
       >
-        <h2 className="flex flex-col items-center text-[clamp(34px,6.2vw,92px)] font-normal leading-[1.05] tracking-[-0.065em] text-[#202020]">
+        <h2 className="flex flex-col items-center text-[clamp(28px,9vw,48px)] font-normal leading-[1.05] tracking-[-0.065em] text-[#202020] md:text-[clamp(48px,6.2vw,92px)]">
           <span
             data-heading-top
             className="block whitespace-nowrap will-change-transform"
@@ -47,7 +73,7 @@ const ComparisonSection: React.FC = () => {
         {/* BEFORE CARD */}
         <article
           data-before-card
-          className="absolute flex flex-col justify-between z-[2] w-[min(450px,44vw)] h-[600px] overflow-hidden rounded-[20px] bg-[#e9e8e3] p-6 text-[#222] shadow-[0_20px_80px_rgba(0,0,0,0.10)] md:rounded-[32px] md:p-10"
+          className={`${card} z-[2] bg-[#e9e8e3] text-[#222] shadow-[0_20px_80px_rgba(0,0,0,0.10)]`}
         >
           {/* Header */}
           <div>
@@ -56,37 +82,18 @@ const ComparisonSection: React.FC = () => {
             </span>
 
             {/* Genovix Logo */}
-            <div className="mt-2 flex items-center gap-2">
-              <div className="w-9 h-9 rounded-full bg-[#ac7fb9] flex items-center justify-center">
-                {/* <svg
-                  width="25"
-                  height="25"
-                  viewBox="0 0 25 25"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <g
-                    stroke="white"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M12.5 3.5L17 8L12.5 12.5L8 8L12.5 3.5Z" />
-                    <path d="M17 8L21.5 12.5L17 17L12.5 12.5" />
-                    <path d="M12.5 12.5L8 17L3.5 12.5L8 8" />
-                    <path d="M8 17L12.5 21.5L17 17" />
-                  </g>
-                </svg> */}
-                <p className="text-[20px] text-white">✿</p>
+            <div className={logoRow}>
+              <div className={`${logoMark} bg-[#ac7fb9]`}>
+                <p className="text-[18px] text-white md:text-[20px]">✿</p>
               </div>
 
-              <span className="text-[28px] leading-none font-semibold tracking-[-1.8px] text-[#242424]">
+              <span className={`${wordmark} text-[#242424]`}>
                 Genovix<sup className="text-[10px] ml-0.5 align-super">TM</sup>
               </span>
             </div>
 
             {/* Headline */}
-            <h2 className="mt-10 text-[clamp(30px,5.2vw,40px)] leading-[1.08] font-medium tracking-[-2.8px] text-[#252525]">
+            <h2 className={`${headline} text-[#252525]`}>
               Fragmented research.
               <br />
               Uncertain outcomes.
@@ -94,13 +101,12 @@ const ComparisonSection: React.FC = () => {
           </div>
 
           {/* Checklist */}
-          <div className="pt-16 flex flex-col gap-6">
-            {beforeItems.map((item, index) => (
-              <div key={index} className="flex items-center gap-3">
-                <div className="w-[31px] h-[31px] shrink-0 rounded-full bg-[#252525] flex items-center justify-center">
+          <div className={list}>
+            {beforeItems.map((item) => (
+              <div key={item} className="flex items-center gap-3">
+                <div className={`${bullet} bg-[#252525]`}>
                   <svg
-                    width="21"
-                    height="21"
+                    className={icon}
                     viewBox="0 0 24 24"
                     fill="none"
                     aria-hidden="true"
@@ -114,9 +120,7 @@ const ComparisonSection: React.FC = () => {
                   </svg>
                 </div>
 
-                <p className="text-[16px] sm:text-[18px] leading-[1.4] font-medium tracking-[-0.65px] text-[#292929]">
-                  {item}
-                </p>
+                <p className={`${itemText} text-[#292929]`}>{item}</p>
               </div>
             ))}
           </div>
@@ -125,44 +129,25 @@ const ComparisonSection: React.FC = () => {
         {/* AFTER CARD */}
         <article
           data-after-card
-          className="absolute z-[1] w-[min(450px,44vw)] h-[600px] flex flex-col justify-between overflow-hidden rounded-[20px] bg-[#ac7fb9] p-6 text-[#ffffff] shadow-[0_20px_80px_rgba(0,0,0,0.12)] md:rounded-[32px] md:p-10"
+          className={`${card} z-[1] bg-[#ac7fb9] text-white shadow-[0_20px_80px_rgba(0,0,0,0.12)]`}
         >
           {/* Header */}
           <div>
             <span className="text-[12px] font-medium text-white/75">After</span>
 
             {/* Genovix Logo */}
-            <div className="mt-2 flex items-center gap-2">
-              <div className="w-9 h-9 rounded-full bg-[#FBFBF8] flex items-center justify-center">
-                {/* <svg
-                  width="25"
-                  height="25"
-                  viewBox="0 0 25 25"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <g
-                    stroke="#ac7fb9"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M12.5 3.5L17 8L12.5 12.5L8 8L12.5 3.5Z" />
-                    <path d="M17 8L21.5 12.5L17 17L12.5 12.5" />
-                    <path d="M12.5 12.5L8 17L3.5 12.5L8 8" />
-                    <path d="M8 17L12.5 21.5L17 17" />
-                  </g>
-                </svg> */}
-                <p className="text-[20px] text-[#ac7fb9]">✿</p>
+            <div className={logoRow}>
+              <div className={`${logoMark} bg-[#FBFBF8]`}>
+                <p className="text-[18px] text-[#ac7fb9] md:text-[20px]">✿</p>
               </div>
 
-              <span className="text-[28px] leading-none font-semibold tracking-[-1.8px] text-white">
+              <span className={`${wordmark} text-white`}>
                 Genovix<sup className="text-[10px] ml-0.5 align-super">TM</sup>
               </span>
             </div>
 
             {/* Headline */}
-            <h2 className="mt-10 text-[clamp(30px,5.2vw,40px)] leading-[1.1] font-medium tracking-[-2.8px] text-white">
+            <h2 className={`${headline} text-white`}>
               Connected research.
               <br />
               Meaningful progress.
@@ -170,14 +155,13 @@ const ComparisonSection: React.FC = () => {
           </div>
 
           {/* Checklist */}
-          <div className="pt-16 flex flex-col gap-6">
-            {afterItems.map((item, index) => (
-              <div key={index} className="flex items-center gap-3">
+          <div className={list}>
+            {afterItems.map((item) => (
+              <div key={item} className="flex items-center gap-3">
                 {/* Check Icon */}
-                <div className="w-[31px] h-[31px] shrink-0 rounded-full bg-[#F5F4E9] flex items-center justify-center">
+                <div className={`${bullet} bg-[#F5F4E9]`}>
                   <svg
-                    width="20"
-                    height="20"
+                    className={icon}
                     viewBox="0 0 24 24"
                     fill="none"
                     aria-hidden="true"
@@ -192,9 +176,7 @@ const ComparisonSection: React.FC = () => {
                   </svg>
                 </div>
 
-                <p className="text-[16px] sm:text-[18px] leading-[1.4] font-medium tracking-[-0.65px] text-white">
-                  {item}
-                </p>
+                <p className={`${itemText} text-white`}>{item}</p>
               </div>
             ))}
           </div>
